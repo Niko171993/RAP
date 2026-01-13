@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rap Lyrics</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg-start: #0f1020;
+        --bg-end: #1a1c3b;
+        --accent: #9b87f5;
+        --accent-2: #ff7ab6;
+        --text: #e8eaf6;
+        --muted: #b7b9d6;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Inter, sans-serif;
+        background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(15, 16, 32, 0.7);
+        backdrop-filter: blur(6px);
+        z-index: 10;
+      }
+
+      header h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6rem 1rem 2rem;
+        text-align: center;
+      }
+
+      .lyrics {
+        max-width: 800px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 2rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      }
+
+      .lyrics p {
+        margin: 0.5rem 0;
+        font-size: clamp(1rem, 2.5vw, 1.25rem);
+      }
+
+      footer {
+        text-align: center;
+        padding: 1rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      .instrumental {
+        color: gold;
+      }
+      .instrumental:hover {
+        color: lightblue;
+      }
+      .instrumental:active {
+        color: red;
+      }
+      .instrumental:visited {
+        color: red;
+      }
+      /* Responsive tweaks */
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 1.2rem;
+        }
+        .lyrics {
+          padding: 1.5rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .lyrics p {
+          font-size: 1rem;
+        }
+        header {
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Hero Lyrics</h1>
+    </header>
+
+    <section class="hero">
+      <div class="lyrics">
+        <a
+          class="instrumental"
+          target="_blank"
+          href="https://www.youtube.com/watch?v=7ho8sGPXQPs"
+          >Click Here for the Instrumental for the Rap song</a
+        >
+        <br />
+        <br />
+        <p>Gaunab Ganabi</p>
+        <p>Paraoz MaraTI</p>
+        <p>beshis mbaravi</p>
+        <p>du-shash kamati</p>
+        <br />
+        <p>laosis cagani</p>
+        <p>leisis pacani</p>
+        <p>luisis barati</p>
+        <p>leeisis blatati</p>
+        <br />
+        <p>kai life doreni</p>
+        <p>kaif life doremi</p>
+        <p>doremifasolasis</p>
+        <p>ballin on rollin me</p>
+        <br />
+        <p>bitches give tests,</p>
+        <p>bozis on cheat,</p>
+        <p>i put water and bread</p>
+        <p>on a table as a g</p>
+        <br />
+        <p>i dont test,</p>
+        <p>i caress,</p>
+        <p>i dont cheat,</p>
+        <p>i fness</p>
+        <p>i dont steal,</p>
+        <p>i god bless,</p>
+        <p>ima robin hood</p>
+        <p>in dis</p>
+        <br />
+        <p>i got everything she needs</p>
+        <p>got all moves, got all ways</p>
+        <p>i care and i share,</p>
+        <p>thats how i walk my way</p>
+        <br />
+        <p>lo in a lolo,</p>
+        <p>low as cholo,</p>
+        <p>cane on my right,</p>
+        <p>and cavy on my lovo</p>
+        <br />
+        <p>im stuffin hard plenty,</p>
+        <p>torchin pipe deadly,</p>
+        <p>my sis torchin with me,</p>
+        <p>and she gettin me heavy</p>
+        <br />
+        <p>red lighter on me,</p>
+        <p>eyes red homie,</p>
+        <p>real red bentley,</p>
+        <p>red flags on me</p>
+      </div>
+    </section>
+
+    <footer>© Your lyrics, your vibe.</footer>
+  </body>
+</html>
